@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #0f6b50;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #d9f7e8;
+    padding: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text h1 span {
+    color: #0f6b50;
+}
+
+.hero-text p {
+    margin: 15px 0;
+}
+
+.hero-text button {
+    padding: 10px 20px;
+    background-color: #0f6b50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-img img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.about {
+    background-color: #e8fff4;
+    padding: 60px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #c8f3df;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.projects {
+    padding: 60px;
+    background-color: #d9f7e8;
+    text-align: center;
+}
+
+.project-card {
+    background-color: #c8f3df;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.contact {
+    padding: 40px;
+    text-align: center;
+    background-color: #0f6b50;
+    color: white;
+}
+
+.footer {
+    padding:20px;
+    text-align: center;
+    background-color: #0f6b50;
+    color: #ffffff;;
+}
